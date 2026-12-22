@@ -62,6 +62,5 @@ const createPhoto = () => {
 };
 
 const createPhotos = () => Array.from({ length: PHOTO_COUNT }, createPhoto);
-createPhotos();
 
 export { createPhotos };
