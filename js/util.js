@@ -1,3 +1,5 @@
+const isEscapeKey = (evt) => evt.key === 'Escape';
+
 const getRandomInteger = (a, b) => {
   const lower = Math.ceil(Math.min(a, b));
   const upper = Math.floor(Math.max(a, b));
@@ -21,4 +23,7 @@ export {
   getRandomArrayElement,
   getRandomInteger,
   createIdGenerator,
+  isEscapeKey,
 };
+
+
